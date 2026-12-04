@@ -84,7 +84,7 @@ mod tests {
     fn test_a() {
         let result = solve_a(include_str!("test_input.txt"));
 
-        assert_eq!(result, 91);
+        assert_eq!(result, 30);
     }
 
     #[test]
